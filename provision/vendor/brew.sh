@@ -51,3 +51,6 @@ brew install --cask stablyai/orca/orca
 
 # rocko-vim.sh 寫入 Claude Code 設定時使用
 brew install jq
+
+# agy (Google Antigravity CLI)
+brew install --cask antigravity-cli

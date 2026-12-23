@@ -33,6 +33,12 @@ mkdir -p "${HOME_PATH}/.gemini"
 ln -sf "${ROCKO_VIM_PATH}/gemini/prompts/agnets.md" "${HOME_PATH}/.gemini/GEMINI.md"
 ln -sf "${ROCKO_VIM_PATH}/gemini/settings/settings.json" "${HOME_PATH}/.gemini/settings.json"
 
+# agy (antigravity cli)
+mkdir -p "${HOME_PATH}/.gemini/antigravity-cli"
+for f in antigravity-cli/settings.json antigravity-cli/keybindings.json; do
+  ln -sf "${ROCKO_VIM_PATH}/gemini/${f}" "${HOME_PATH}/.gemini/${f}"
+done
+
 # yazi
 ln -sfn "${ROCKO_VIM_PATH}/yazi" "${HOME_PATH}/.config/yazi"
 
