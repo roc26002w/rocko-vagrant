@@ -35,9 +35,10 @@ ln -sf "${ROCKO_VIM_PATH}/gemini/settings/settings.json" "${HOME_PATH}/.gemini/s
 
 # agy (antigravity cli)
 mkdir -p "${HOME_PATH}/.gemini/antigravity-cli"
-for f in antigravity-cli/settings.json antigravity-cli/keybindings.json; do
-  ln -sf "${ROCKO_VIM_PATH}/gemini/${f}" "${HOME_PATH}/.gemini/${f}"
-done
+ln -sf "${ROCKO_VIM_PATH}/gemini/antigravity-cli/keybindings.json" "${HOME_PATH}/.gemini/antigravity-cli/keybindings.json"
+# settings.json 會被 agy 寫入本機信任路徑，只複製不連結，避免寫回 repo
+[ -e "${HOME_PATH}/.gemini/antigravity-cli/settings.json" ] \
+  || cp "${ROCKO_VIM_PATH}/gemini/antigravity-cli/settings.json" "${HOME_PATH}/.gemini/antigravity-cli/settings.json"
 
 # yazi
 ln -sfn "${ROCKO_VIM_PATH}/yazi" "${HOME_PATH}/.config/yazi"
