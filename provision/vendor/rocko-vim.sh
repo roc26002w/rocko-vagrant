@@ -2,7 +2,7 @@
 
 ROCKO_VIM_PATH="${HOME_PATH}/code/rocko-vim"
 
-git clone --branch macos https://github.com/roc26002w/rocko-vim.git "${ROCKO_VIM_PATH}"
+git clone --branch macos git@github.com:roc26002w/rocko-vim.git "${ROCKO_VIM_PATH}"
 mkdir -p "${HOME_PATH}/.config"
 
 # zsh
